@@ -47,5 +47,4 @@ policies and is not needed here. Policy behavior is unchanged. See [CHANGELOG.md
 
 ## License
 
-No license file is present; all rights are reserved by default until the owner
-chooses one.
+Licensed under the [Apache License, Version 2.0](LICENSE).

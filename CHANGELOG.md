@@ -2,6 +2,9 @@
 
 ## 1.0.0 - 2026-11-20
 
+### License
+- The project is now licensed under the Apache License 2.0 (`LICENSE`).
+
 ### Breaking
 - Policy migrated to Rego v1 syntax (`default allow := false`, `allow if { ... }`).
   It now requires **OPA 1.0 or newer**; OPA 0.x will reject it unless run with
